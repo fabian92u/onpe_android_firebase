@@ -1,0 +1,1 @@
+Agregar el archivo google-services.json dentro de app/ despues de registrar la aplicacion en Firebase Console.

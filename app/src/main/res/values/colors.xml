@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="onpe_primary">#7C1328</color>
+    <color name="onpe_primary_dark">#5E0E1D</color>
+    <color name="onpe_secondary">#A61E39</color>
+    <color name="onpe_background">#F7F2EE</color>
+    <color name="onpe_surface">#FFFFFF</color>
+    <color name="onpe_border">#E5DBD6</color>
+    <color name="onpe_text_primary">#241A18</color>
+    <color name="onpe_text_secondary">#6E605A</color>
+    <color name="onpe_success">#2E7D32</color>
+    <color name="black">#000000</color>
+    <color name="white">#FFFFFF</color>
+</resources>
